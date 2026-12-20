@@ -1,0 +1,11 @@
+{
+  "format": "adobe-dual-workbench-layout",
+  "version": 3,
+  "app": "ai",
+  "preset": "ai-focus",
+  "dock": {
+    "kernel": "main", "script": "main", "analysis": "main", "library": "main", "design": "left", "templates": "main", "guide": "main",
+    "ai-kernel": "main", "ai-script": "main", "ai-analysis": "main", "ai-library": "right", "ai-templates": "right", "ai-triage": "main", "ai-guide": "main", "link": "main"
+  },
+  "floats": {}
+}
